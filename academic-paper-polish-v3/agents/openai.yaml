@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Paper Polish V3"
+  short_description: "以证据为中心重构论文故事、定位贡献并完成高质量投稿返修"
+  default_prompt: "Use $academic-paper-polish-v3 to diagnose and revise my manuscript into an evidence-aligned, publication-ready story."
